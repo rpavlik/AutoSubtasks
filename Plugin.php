@@ -7,6 +7,7 @@ use Kanboard\Plugin\AutoSubtasks\Action\AutoCreateSubtask;
 use Kanboard\Plugin\AutoSubtasks\Action\AutoCreateSubtaskVanilla;
 use Kanboard\Plugin\AutoSubtasks\Action\CategoryAutoSubtask;
 use Kanboard\Plugin\AutoSubtasks\Action\CategoryAutoSubtaskVanilla;
+use Kanboard\Plugin\AutoSubtasks\Action\CategoryColAutoSubtaskVanilla;
 
 class Plugin extends Base
 
@@ -15,15 +16,15 @@ class Plugin extends Base
 
   {
     $this->template->setTemplateOverride('action_creation/params', 'autoSubtasks:action_creation/params');
-    
+
     if (file_exists('plugins/Subtaskdate')) {
       $this->actionManager->register(new AutoCreateSubtask($this->container));
       $this->actionManager->register(new CategoryAutoSubtask($this->container));
     } else {
       $this->actionManager->register(new AutoCreateSubtaskVanilla($this->container));
       $this->actionManager->register(new CategoryAutoSubtaskVanilla($this->container));
+      $this->actionManager->register(new CategoryColAutoSubtaskVanilla($this->container));
     }
-    
   }
 
   public function getPluginName()

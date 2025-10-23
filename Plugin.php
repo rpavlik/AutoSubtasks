@@ -36,22 +36,22 @@ class Plugin extends Base
 
   public function getPluginAuthor()
   {
-    return 'Craig Crosby';
+    return 'Craig Crosby, Rylie Pavlik';
   }
 
   public function getPluginVersion()
   {
-    return '2.1.0';
+    return '2.2.0~rylie1';
   }
   
   public function getPluginDescription()
   {
-    return 'Adding automatic actions for subtasks';
+    return 'Adding automatic actions for subtasks (fork)';
   }
 
   public function getPluginHomepage()
   {
-    return 'https://github.com/creecros/AutoSubtasks';
+    return 'https://github.com/rpavlik/AutoSubtasks';
   }
   
   public function getCompatibleVersion()

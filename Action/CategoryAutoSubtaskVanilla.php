@@ -40,7 +40,6 @@ class CategoryAutoSubtaskVanilla extends Base
       'task' => array(
         'project_id',
         'category_id',
-        'title',
       ),
     );
   }

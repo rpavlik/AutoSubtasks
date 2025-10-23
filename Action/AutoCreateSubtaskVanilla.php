@@ -42,7 +42,6 @@ class AutoCreateSubtaskVanilla extends Base
       'task' => array(
         'project_id',
         'column_id',
-        'title',
       ),
     );
   }

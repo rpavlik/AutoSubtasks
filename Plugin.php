@@ -8,6 +8,7 @@ use Kanboard\Plugin\AutoSubtasks\Action\AutoCreateSubtaskVanilla;
 use Kanboard\Plugin\AutoSubtasks\Action\CategoryAutoSubtask;
 use Kanboard\Plugin\AutoSubtasks\Action\CategoryAutoSubtaskVanilla;
 use Kanboard\Plugin\AutoSubtasks\Action\CategoryColAutoSubtaskVanilla;
+use Kanboard\Plugin\AutoSubtasks\Action\SwimlaneAutoCreateSubtaskVanilla;
 
 class Plugin extends Base
 
@@ -24,6 +25,7 @@ class Plugin extends Base
       $this->actionManager->register(new AutoCreateSubtaskVanilla($this->container));
       $this->actionManager->register(new CategoryAutoSubtaskVanilla($this->container));
       $this->actionManager->register(new CategoryColAutoSubtaskVanilla($this->container));
+      $this->actionManager->register(new SwimlaneAutoCreateSubtaskVanilla($this->container));
     }
   }
 

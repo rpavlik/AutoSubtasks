@@ -48,6 +48,8 @@ class AutoCreateSubtaskVanilla extends Base
 
   public function doAction(array $data)
   {
+    $this->logger->debug('RYLIE AutoCreateSubtaskVanilla.doAction');
+
     //get the value of 'multitasktitles' in stead of the original 'titles'
     $title_test = $this->getParam('multitasktitles');
     $title_test = preg_replace("/^\s+/m", $data['task']['title'] . "\r\n", $title_test);
